@@ -1,6 +1,6 @@
 # Zorvo Homebrew tap
 
-Installs [Zorvo](https://zorvolabs.xyz), a Mac app for Claude Code, Codex, Qwen Code and the other
+Installs [Zorvo](https://ai.zorvolabs.xyz), a Mac app for Claude Code, Codex, Qwen Code and the other
 agents in the ACP registry.
 
 ```bash
