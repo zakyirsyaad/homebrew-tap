@@ -1,11 +1,11 @@
 cask "zorvo" do
-  version "0.16.0"
-  sha256 "6c34842109aa8b6d54dd575cf4325c237822841de4fa3c044ff55319182bbed5"
+  version "0.30.0"
+  sha256 "dff5fbaf80cf4c37e81c7faa347464fc4f11cfc210be893d9720b6b1cea81974"
 
   url "https://github.com/zakyirsyaad/zorvo/releases/download/v#{version}/Zorvo_#{version}_universal.dmg"
   name "Zorvo"
   desc "Desktop app for Claude Code, Codex, Qwen Code and other ACP coding agents"
-  homepage "https://zorvolabs.xyz/"
+  homepage "https://ai.zorvolabs.xyz/"
 
   livecheck do
     url :url
